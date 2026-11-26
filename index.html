@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Code Route Sénégal</title>
+  <meta name="description" content="Apprends le code de la route sénégalais : cours interactifs, simulateurs et examen blanc chronométré." />
+  <meta name="theme-color" content="#05070d" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,6 96,90 4,90' fill='%23fff' stroke='%23e31b23' stroke-width='9' stroke-linejoin='round'/%3E%3Cpolygon fill='%2300853f' points='50,38 55,53 71,53 58,62 63,77 50,68 37,77 42,62 29,53 45,53'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a href="#/" class="brand" aria-label="Accueil">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40"><rect x="1" y="1" width="38" height="38" rx="10" fill="none" stroke="currentColor" stroke-opacity=".3"/><path d="M8 26 L14 14 H26 L32 26" fill="none" stroke="var(--yellow)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13" cy="27" r="3" fill="var(--green)"/><circle cx="27" cy="27" r="3" fill="var(--red)"/></svg>
+      </span>
+      <span class="brand-text">CODE<b>ROUTE</b><small>SN</small></span>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#/" data-nav="home">Accueil</a>
+      <a href="#/cours" data-nav="cours">Cours</a>
+      <a href="#/examen" data-nav="examen">Examen blanc</a>
+    </nav>
+    <div class="flag-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="footer">
+    <div class="flag-line" aria-hidden="true"><i></i><i></i><i></i></div>
+    <p>D'après le programme de cours de Code de la Route de <b>M. NIASSE</b>. Outil d'entraînement — en cas de doute, la réglementation officielle et votre auto-école font foi.</p>
+    <p class="muted">Fait au Sénégal 🇸🇳 · Roulez prudemment.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
